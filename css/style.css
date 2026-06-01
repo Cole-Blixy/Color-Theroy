@@ -1,0 +1,179 @@
+body {
+background: linear-gradient(to right, #f4f4f4, #dfe9f3);
+font-family: Arial, sans-serif;
+}
+
+h1 {
+text-align: center;
+margin: 40px 0;
+font-weight: bold;
+}
+
+h2 {
+text-align: center;
+margin-top: 50px;
+margin-bottom: 20px;
+color: #333;
+}
+
+h3 {
+text-align: center;
+margin-bottom: 20px;
+color: #444;
+}
+
+.section {
+margin-bottom: 50px;
+}
+
+.color-box {
+height: 120px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+font-weight: bold;
+border-radius: 10px;
+margin-bottom: 15px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.dark-text {
+color: black;
+}
+
+/* Primary Colors */
+.red {
+background: #FF0000;
+}
+
+.yellow {
+background: #FFFF00;
+}
+
+.blue {
+background: #0000FF;
+}
+
+/* Secondary Colors */
+.orange {
+background: #FFA500;
+}
+
+.purple {
+background: #800080;
+}
+
+.green {
+background: #008000;
+}
+
+/* Tertiary Colors */
+.tertiary1 {
+background: #FF4500;
+}
+
+.tertiary2 {
+background: #FFD700;
+}
+
+.tertiary3 {
+background: #7FFF00;
+}
+
+.tertiary4 {
+background: #00FFFF;
+}
+
+.tertiary5 {
+background: #4B0082;
+}
+
+.tertiary6 {
+background: #FF1493;
+}
+
+/* Cool Colors */
+.cool1 {
+background: #00BFFF;
+}
+
+.cool2 {
+background: #20B2AA;
+}
+
+.cool3 {
+background: #4682B4;
+}
+
+.cool4 {
+background: #6A5ACD;
+}
+
+/* Warm Colors */
+.warm1 {
+background: #FF6347;
+}
+
+.warm2 {
+background: #FF8C00;
+}
+
+.warm3 {
+background: #FFD700;
+}
+
+.warm4 {
+background: #DC143C;
+}
+
+/* Analogous */
+.analogous1 {
+background: #00CED1;
+}
+
+.analogous2 {
+background: #20B2AA;
+}
+
+.analogous3 {
+background: #3CB371;
+}
+
+/* Tetradic */
+.tetradic1 {
+background: #FF5733;
+}
+
+.tetradic2 {
+background: #33FF57;
+}
+
+.tetradic3 {
+background: #3357FF;
+}
+
+.tetradic4 {
+background: #FF33A8;
+}
+
+/* Color Palette */
+.palette1 {
+background: #264653;
+}
+
+.palette2 {
+background: #2A9D8F;
+}
+
+.palette3 {
+background: #E9C46A;
+}
+
+.palette4 {
+background: #F4A261;
+}
+
+.palette5 {
+background: #E76F51;
+}
